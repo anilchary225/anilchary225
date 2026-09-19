@@ -1,5 +1,40 @@
-# 💫 About Me:
-- 🔭 I’m currently working on Machine Learning and Full-Stack Web Development projects using Python, ReactJS, and FastAPI.<br><br>- 🌱 I’m currently learning Advanced Backend Development, Data Structures & Algorithms, and Cloud Technologies.<br><br>- 👯 I’m looking to collaborate on AI/ML projects, web applications, and open-source development.<br><br>- 🤔 I’m looking for help with improving system design, scalable backend architecture, and interview preparation for software engineering roles.<br><br>- 💬 Ask me about Python, Machine Learning, ReactJS, FastAPI, MySQL, APIs, and Data Analysis.<br><br>- 📫 How to reach me: vadlaanilchary225@gmail.com<br><br>- 😄 Pronouns: He/Him<br><br>- ⚡ Fun fact: I built a speech recognition system for a Hexapod robot using ASR and DNN for real-time voice command interaction.
+# 👋 Hi, I'm Anil Chary
+
+### AI/ML | Python Backend | Full-Stack Development | Generative AI
+
+I'm a B.Tech Artificial Intelligence graduate passionate about building
+AI-powered applications, backend systems, and modern full-stack web applications.
+
+I enjoy working across **Python, Machine Learning, Generative AI, RAG, FastAPI,
+React, databases, and cloud technologies**, while continuously improving my
+problem-solving, system design, and software engineering skills.
+
+---
+
+## 💫 About Me
+
+- 🔭 **Currently building:** **VAC AI**, an AI chatbot/workspace evolving from my **AskMyResume Analyzer** project using LLMs, RAG, document processing, embeddings, and vector databases.
+
+- 🤖 **Current focus:** Generative AI, LLM applications, RAG pipelines, AI-powered document analysis, and intelligent chatbot development.
+
+- 🌱 **Currently learning:** Advanced Backend Development, Data Structures & Algorithms, System Design, Cloud Technologies, and scalable application architecture.
+
+- 💻 **Development interests:** Python Backend Development, Full-Stack Development, Machine Learning, AI/ML applications, REST APIs, databases, and cloud deployment.
+
+- 🚀 **Building toward:** Production-ready AI applications that combine intelligent retrieval, document understanding, conversational AI, and full-stack experiences.
+
+- 👯 **Looking to collaborate on:** AI/ML projects, Generative AI applications, full-stack applications, backend systems, and open-source projects.
+
+- 💬 **Ask me about:** Python, Machine Learning, Generative AI, RAG, FastAPI, ReactJS, REST APIs, MySQL, MongoDB, and Data Analysis.
+
+- 📫 **How to reach me:** `vadlaanilchary225@gmail.com`
+
+- 😄 **Pronouns:** He/Him
+
+- ⚡ **Fun fact:** I built a speech recognition system for a Hexapod robot using ASR and DNNs for real-time voice-command interaction.
+
+---
+
 
 
 ## 🌐 Socials:
